@@ -91,7 +91,9 @@ https://us.cloud.langfuse.com/project/cmx6lm5nc04x3ad0eamj76qbg/experiments/resu
 
 - **PR שעבר:** https://github.com/tamarmargi/Advance-AI/pull/1 – מעביר את `ACTIVE` ל־v3. השער עבר: כל המדדים מעל הסף, ואין רגרסיה מול ה־baseline.
 - **PR שנחסם:** https://github.com/tamarmargi/Advance-AI/pull/2 – מוחק מ־v3 את הכלל "אם לא מצאת מקור לחלק מהשאלה, כתבי במפורש מה לא מצאת. אל תנחשי." (נפתח מול `gate/activate-v3`, כדי שה־diff יכיל רק את המחיקה.)
-- **צילום של ההערה ב־PR החסום:** _TODO – להוסיף צילום_
+- **צילום של ההערה ב־PR החסום:**
+
+  ![הערת השער ב־PR החסום](blocked-pr.png)
 
 **איזה כלל חסם, ולמה זה נכון שהוא חסם?**
 
