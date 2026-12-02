@@ -24,6 +24,11 @@ jobs:
     timeout-minutes: 30
     env:
       LLM_BACKEND: sim       # the simulated agent: free
+      # Our own code (research/tracing.py) creates a Langfuse client from these, separately from the action:
+      # without LANGFUSE_BASE_URL it defaults to the EU host and gets 401 on a US project.
+      LANGFUSE_BASE_URL: https://us.cloud.langfuse.com
+      LANGFUSE_PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+      LANGFUSE_SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
